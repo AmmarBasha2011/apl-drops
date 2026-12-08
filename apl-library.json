@@ -1,0 +1,20 @@
+{
+  "name": "drops",
+  "package": "drops",
+  "version": "1.0.0",
+  "title": "مكتبة drops — مكتبة drops للغة APL للغة APL",
+  "description": "مكتبة drops للغة APL. كلمات عربية للغة APL تلف حزمة drops.",
+  "entry": "drops_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "drops"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "drops"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-drops"
+}
