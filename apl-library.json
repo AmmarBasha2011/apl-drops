@@ -3,7 +3,7 @@
  "package": "drops",
  "version": "1.0.0",
  "title": "مكتبة drops للغة APL",
- "description": "مكتبة drops للغة APL. كلمات عربية للغة APL تلف حزمة drops.",
+ "description": "إدارة نشر الخوادم بـ ssh وdocker-compose بأسماء عربية: قراءة الإعداد وتوليد ملف البيئة.",
  "entry": "drops_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
